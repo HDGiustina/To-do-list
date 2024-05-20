@@ -29,7 +29,7 @@ npm install
 ### Inicialização projeto
 
 ```sh
-npm run dev
+npm run serve
 ```
 
 
