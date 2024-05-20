@@ -1,14 +1,24 @@
-# to-do-list
+# To Do List
 
-This template should help get you started developing with Vue 3 in Vite.
+Projeto de lista de Tarefas em Vue 3.
 
-## Recommended IDE Setup
+## Server Setup
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Abra o promt de comando na pasta **"api"** deste projeto, instale o json-server e rode o comando para iniciar o server.
 
-## Customize configuration
+### Instalação json-server
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
+```sh
+npm install -g json-server@0.17.4 
+```
+
+### Inicialização json-server
+```sh
+json-server --watch database.json
+```
+
+Para funcionar o projeto é necessário manter o server rodando durante todo o tempo.
+
 
 ## Project Setup
 
@@ -16,20 +26,13 @@ See [Vite Configuration Reference](https://vitejs.dev/config/).
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### Inicialização projeto
 
 ```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
 
-```sh
-npm run build
-```
 
-### Lint with [ESLint](https://eslint.org/)
 
-```sh
-npm run lint
-```
+
