@@ -2,7 +2,7 @@
   <header class="text-center mt-10 text-white	">
     <div >
       <nav>
-        <RouterLink to="/">Home</RouterLink>
+        <RouterLink to="/">Home</RouterLink> <br>
         <!-- <RouterLink to="/about">About</RouterLink> -->
       </nav>
     </div>
@@ -13,6 +13,15 @@
 
 <script >
 import { RouterLink, RouterView } from 'vue-router'
+
+export default {
+  components: {
+    RouterLink,
+    RouterView,
+  },
+  data: () => ({
+  }),
+}
 
 </script>
 
