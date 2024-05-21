@@ -2,16 +2,15 @@
   <main>
     <div class="px-3 py-10 md:px-10">
       <div class="w-full sm:w-1/2 lg:w-1/3 mx-auto">
-
-        <Loading v-if="loading" />
-
         <ToDoFormVue />
 
         <ToDoComponent v-for="todo in state.todos" :key="todo.id" :title="todo.title" :completed="todo.completed" 
           @removeToDo="removeToDo(todo.id)" @updateToDo="updateToDo(todo.id, $event)" 
         />
 
-        <EmptyAlert v-if="state.todos.length == 0" />
+        <Loading v-if="state.loading" />
+
+        <EmptyAlert v-else-if="state.todos.length == 0 " />
       </div>
     </div>
   </main>
@@ -34,7 +33,6 @@ export default {
   data() {
     return {
       state: useToDoStore(),
-      loading: false,
     }
   },
   mounted() {

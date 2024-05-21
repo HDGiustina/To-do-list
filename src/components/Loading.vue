@@ -1,6 +1,6 @@
 <template>
-    <div class="text-center">
-        <img src="@/assets/img/spinner.svg" alt="" class="inline-block w-5 h-5">
+    <div class="text-center mt-10">
+        <img src="@/assets/img/spinner.svg" alt="" class="inline-block w-8 h-8">
     </div>
 </template>
 
