@@ -1,38 +1,35 @@
-# To Do List
+﻿# To-do-list
 
-Projeto de lista de Tarefas em Vue 3.
+Lista de tarefas feita como estudo de Vue 3 e do fluxo completo entre interface e uma API local. É possível criar tarefas, marcar ou desmarcar como concluídas, editar e remover itens.
 
-## Server Setup
+## Tecnologias
 
-Abra o promt de comando na pasta **"api"** deste projeto, instale o json-server e rode o comando para iniciar o server.
+Vue 3, Vite, Pinia, Vue Router, Tailwind CSS, Axios e JSON Server. Os dados de exemplo estão em `api/database.json`.
 
-### Instalação json-server
+## Executar localmente
 
-```sh
-npm install -g json-server@0.17.4 
+Use Node.js e dois terminais na pasta do projeto:
+
+```bash
+npm ci
+npx json-server@0.17.4 --watch api/database.json --port 3000
 ```
 
-### Inicialização json-server
-```sh
-json-server --watch database.json
-```
+No segundo terminal:
 
-Para funcionar o projeto é necessário manter o server rodando durante todo o tempo.
-
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Inicialização projeto
-
-```sh
+```bash
 npm run serve
 ```
 
+Abra o endereço mostrado pelo Vite, normalmente `http://localhost:5173/`. A interface acessa o JSON Server em `http://localhost:3000/todos`; mantenha ambos ligados. Alterações feitas na lista são gravadas no arquivo `api/database.json`.
 
+Para conferir a compilação: `npm run build`.
 
+## Estrutura
 
+- `src/views/HomeView.vue`: tela principal.
+- `src/components`: formulário, tarefas e estados de carregamento/vazio.
+- `src/stores/toDo.js`: estado e chamadas à API local.
+- `api/database.json`: tarefas usadas na demonstração.
 
+Este é um projeto de aprendizado, não um serviço publicado em produção.
